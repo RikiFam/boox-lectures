@@ -1,0 +1,7 @@
+/build/
+/private/
+*.jks
+*.keystore
+*.apk
+*.idsig
+*.cer
